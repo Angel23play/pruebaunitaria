@@ -1,0 +1,461 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{536BA6CC-9751-42CD-BAAA-DF8C030AA70D}|Pruebas unitarias\\Pruebas unitarias.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\pruebas unitarias\\usuariotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{536BA6CC-9751-42CD-BAAA-DF8C030AA70D}|Pruebas unitarias\\Pruebas unitarias.csproj|solutionrelative:pruebas unitarias\\usuariotests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\usuario\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\usuario\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\usuario\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\usuario\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\usuario\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\usuario\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\usuario\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\usuario\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\models\\primebeautycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\models\\primebeautycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{536BA6CC-9751-42CD-BAAA-DF8C030AA70D}|Pruebas unitarias\\Pruebas unitarias.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\pruebas unitarias\\pruebas unitarias.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{536BA6CC-9751-42CD-BAAA-DF8C030AA70D}|Pruebas unitarias\\Pruebas unitarias.csproj|solutionrelative:pruebas unitarias\\pruebas unitarias.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\primebeautymvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\primebeautymvc.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\usuario\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\usuario\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\usuario\\update.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\usuario\\update.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\citas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\citas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\models\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|c:\\users\\loqpc\\documents\\nuevo\\prueba\\primebeautymvc\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C0AD9E7-2D06-4B3E-94D2-3F81FA7FD8C7}|PrimeBeautyMVC\\PrimeBeautyMVC.csproj|solutionrelative:primebeautymvc\\controllers\\citascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 269,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Create.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Usuario\\Create.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Create.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Usuario\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T00:58:40.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Program.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Program.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwDAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T23:35:51.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Usuario\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Delete.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Usuario\\Delete.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T01:16:16.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Login\\Login.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T23:22:33.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Models\\Usuario.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Models\\Usuario.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T23:26:19.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Pruebas unitarias",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\Pruebas unitarias\\Pruebas unitarias.csproj",
+              "RelativeDocumentMoniker": "Pruebas unitarias\\Pruebas unitarias.csproj",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\Pruebas unitarias\\Pruebas unitarias.csproj",
+              "RelativeToolTip": "Pruebas unitarias\\Pruebas unitarias.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-09T01:47:22.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioTests.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\Pruebas unitarias\\UsuarioTests.cs",
+              "RelativeDocumentMoniker": "Pruebas unitarias\\UsuarioTests.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\Pruebas unitarias\\UsuarioTests.cs",
+              "RelativeToolTip": "Pruebas unitarias\\UsuarioTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T01:35:57.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T01:06:22.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Usuario\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Delete.cshtml.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Usuario\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T02:15:49.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Update.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Usuario\\Update.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Update.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Usuario\\Update.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T01:03:10.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PrimebeautyContext.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Models\\PrimebeautyContext.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Models\\PrimebeautyContext.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Models\\PrimebeautyContext.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Models\\PrimebeautyContext.cs",
+              "ViewState": "AgIAAPEAAAAAAAAAAAAIwAEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T02:18:06.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAASwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T22:56:34.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PrimeBeautyMVC",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\PrimeBeautyMVC.csproj",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\PrimeBeautyMVC.csproj",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\PrimeBeautyMVC.csproj",
+              "RelativeToolTip": "PrimeBeautyMVC\\PrimeBeautyMVC.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-08T22:41:22.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Update.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Update.cshtml.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Usuario\\Update.cshtml.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Update.cshtml.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Usuario\\Update.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T01:25:33.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Usuario\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Usuario\\Create.cshtml.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Usuario\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T01:02:37.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\appsettings.json",
+              "RelativeToolTip": "PrimeBeautyMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-09T00:42:25.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Citas\\Index.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Citas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Citas\\Index.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Citas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T23:54:52.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Cita.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Models\\Cita.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Models\\Cita.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Models\\Cita.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Models\\Cita.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T23:54:41.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T23:51:59.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T23:51:55.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T23:45:22.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T23:45:20.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "PrimeBeautyMVC\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T23:45:17.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CitasController.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Controllers\\CitasController.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Controllers\\CitasController.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Controllers\\CitasController.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Controllers\\CitasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T23:31:04.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PagoController.cs",
+              "DocumentMoniker": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Controllers\\PagoController.cs",
+              "RelativeDocumentMoniker": "PrimeBeautyMVC\\Controllers\\PagoController.cs",
+              "ToolTip": "C:\\Users\\LOQPC\\Documents\\Nuevo\\Prueba\\PrimeBeautyMVC\\Controllers\\PagoController.cs",
+              "RelativeToolTip": "PrimeBeautyMVC\\Controllers\\PagoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T23:29:35.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "PrimeBeautyMVC\\PrimeBeautyMVC.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Pruebas unitarias\\Pruebas unitarias.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

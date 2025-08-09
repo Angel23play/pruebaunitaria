@@ -1,0 +1,40 @@
+﻿@model List<Empleado>
+
+<h1 class="text-center text-primary">Listado de Empleados</h1>
+
+<table class="mt-5 table table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Id</th>
+            th*
+        </tr>
+    </thead>
+    <tbody>
+
+
+        @{
+            if (!Model.Any())
+            {
+                <tr>
+                    <td colspan="6" class="bg-info"> No existen registros </td>
+
+                </tr>
+            }
+            else
+            {
+
+                foreach (var empleado in Model)
+                {
+                    <tr>
+                        <td>@empleado.Id</td>
+                        <td>@empleado.Nombre</td>
+                        <td>@empleado.Tipo</td>
+                        <td>@empleado.Apellido</td>
+                        <td>@empleado.Telefono</td>
+                        <td>@empleado.Email</td>
+                    </tr>
+                }
+            }
+        }
+    </tbody>
+</table>
